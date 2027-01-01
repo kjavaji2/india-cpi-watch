@@ -1,0 +1,15 @@
+{
+  "series": "India CPI Watch",
+  "author": "Karan Javaji",
+  "issue": "2027-01-01",
+  "issue_time_zone": "Asia/Kolkata",
+  "status": "First public issue, after the target month ended",
+  "target_month": "2026-12",
+  "target": "MoSPI first provisional All-India Combined General CPI annual inflation rate",
+  "index_base": "2024=100",
+  "forecast_percent": 5.89,
+  "scheduled_release": "2027-01-12",
+  "score": "Absolute difference in percentage points between 5.89 and the first published rate. Retain the first result after revisions.",
+  "comparison": "Reuters median and Mint median separately, on shared months, with survey dates where available. Score this post-month issue separately from any mid-month series.",
+  "url": "https://india-cpi-watch.evergreenleaf1024.chatgpt.site/"
+}

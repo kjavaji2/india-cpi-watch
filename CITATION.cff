@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the dated forecast when using this dataset."
+title: "India CPI Watch. December 2026 inflation forecast"
+type: dataset
+authors:
+  - family-names: Javaji
+    given-names: Karan
+date-released: 2027-01-01
+version: "2026.12"
+url: "https://india-cpi-watch.evergreenleaf1024.chatgpt.site/"
+keywords:
+  - India
+  - CPI
+  - nowcasting
+  - inflation
+  - macroeconomics
